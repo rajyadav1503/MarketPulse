@@ -1,0 +1,15 @@
+{
+  "name": "marketpulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MarketPulse - AI-powered B2B sales and marketing intelligence platform (educational MERN project)",
+  "scripts": {
+    "setup": "npm --prefix backend install && npm --prefix frontend install",
+    "build": "npm --prefix frontend run build",
+    "start": "node backend/server.js",
+    "dev:api": "node backend/server.js",
+    "dev:web": "npm --prefix frontend run dev",
+    "seed": "node backend/scripts/seed.js",
+    "test": "npm --prefix backend test"
+  }
+}
